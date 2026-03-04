@@ -42,7 +42,7 @@ public class LibraryManagerTest {
   @Test
   void testAddBook() {
     libraryManager.addBook("book1", 2);
-    assertEquals(libraryManager.getAvailableCopies("book1"), 2);
+    assertEquals(2, libraryManager.getAvailableCopies("book1"));
   }
 
   @Test
